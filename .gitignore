@@ -13,6 +13,6 @@ hf_cache/
 *.pt
 *.safetensors
 wandb/
-runs/
+/runs/
 outputs/
 .env

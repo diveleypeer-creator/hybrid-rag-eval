@@ -1,0 +1,30 @@
+{
+  "dataset": "scifact",
+  "data_dir": "data/scifact",
+  "split": "test",
+  "retriever": "tfidf",
+  "tag": "tfidf",
+  "num_corpus_docs": 5183,
+  "num_qrels_queries": 300,
+  "top_k_retrieved": 100,
+  "ndcg_gain": "linear",
+  "ignore_identical_ids": true,
+  "metrics": {
+    "Recall@5": 0.693833,
+    "Recall@10": 0.763,
+    "Recall@20": 0.820167,
+    "MRR@10": 0.584251,
+    "nDCG@10": 0.62094
+  },
+  "offline_index_build_s": 3.5099,
+  "latency_scope": "per-query end-to-end retrieval (query transform + index search); offline index build excluded",
+  "warmup_queries_excluded_from_latency": 5,
+  "query_latency_ms": {
+    "p50_ms": 29.5906,
+    "p95_ms": 52.1716,
+    "mean_ms": 33.0962,
+    "min_ms": 25.0568,
+    "max_ms": 78.2577
+  },
+  "saved_run_path": "results\\runs\\scifact_tfidf_top100.json"
+}
